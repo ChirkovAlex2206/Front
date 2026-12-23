@@ -1,0 +1,66 @@
+.banner { 
+  background: #e8f5e9; 
+  padding: 80px 0; 
+  text-align: center;
+}
+.banner h1 {
+  font-size: 48px;
+  color: #2E8B57;
+}
+.saleSection { padding: 40px 0; }
+.saleBox { 
+  background: #2E8B57; 
+  color: white; 
+  padding: 40px; 
+  border-radius: 10px; 
+  text-align: center;
+}
+.form { 
+  display: flex; 
+  gap: 15px; 
+  margin-top: 20px; 
+  justify-content: center;
+}
+.form input { 
+  padding: 12px; 
+  border-radius: 4px; 
+  border: none; 
+  width: 200px;
+}
+.form button { 
+  padding: 12px 24px; 
+  background: #FFD700; 
+  border: none; 
+  border-radius: 4px; 
+  cursor: pointer; 
+  font-weight: bold;
+}
+.categories, .products { padding: 40px 0; }
+.categoryGrid { 
+  display: flex; 
+  gap: 20px; 
+  margin-top: 20px; 
+  overflow-x: auto; 
+  padding-bottom: 20px;
+}
+.categoryCard { 
+  text-align: center; 
+  min-width: 150px; 
+  transition: transform 0.2s;
+}
+.categoryCard:hover {
+  transform: scale(1.05);
+}
+.categoryCard img { 
+  width: 120px; 
+  height: 120px; 
+  border-radius: 50%; 
+  object-fit: cover; 
+  margin-bottom: 10px;
+}
+.productGrid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+  gap: 20px; 
+  margin-top: 20px; 
+}

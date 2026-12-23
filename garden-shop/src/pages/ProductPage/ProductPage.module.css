@@ -1,0 +1,55 @@
+.productWrapper {
+  padding: 60px 20px;
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;
+}
+.image {
+  width: 45%;
+  max-height: 500px;
+  object-fit: contain;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 20px;
+}
+.info {
+  flex: 1;
+}
+.info h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+.priceBlock {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.price {
+  color: #3CB371;
+  font-size: 36px;
+}
+.oldPrice {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 20px;
+}
+.description {
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #666;
+}
+.btn {
+  background: #3CB371;
+  color: white;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+.btn:hover {
+  background: #2E8B57;
+}
